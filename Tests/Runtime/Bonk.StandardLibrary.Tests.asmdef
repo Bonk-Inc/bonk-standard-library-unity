@@ -1,7 +1,7 @@
 {
-  "name": "Bonk.BonkStandardLibrary.Tests",
+  "name": "Bonk.StandardLibrary.Tests",
   "references": [
-    "Bonk.BonkStandardLibrary"
+    "Bonk.StandardLibrary"
   ],
   "includePlatforms": [],
   "excludePlatforms": []

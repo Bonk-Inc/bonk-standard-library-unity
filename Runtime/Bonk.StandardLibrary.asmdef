@@ -1,0 +1,17 @@
+{
+    "name": "Bonk.StandardLibrary",
+    "rootNamespace": "Bonk.StandardLibrary",
+    "references": [
+        "Unity.Cinemachine",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
