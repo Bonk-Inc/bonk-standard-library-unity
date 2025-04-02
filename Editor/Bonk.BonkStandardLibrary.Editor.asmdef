@@ -1,0 +1,9 @@
+{
+  "name": "Bonk.BonkStandardLibrary.Editor",
+  "references": [
+    "Bonk.BonkStandardLibrary"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}

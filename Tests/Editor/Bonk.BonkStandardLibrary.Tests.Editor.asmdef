@@ -1,0 +1,11 @@
+{
+  "name": "Bonk.BonkStandardLibrary.Tests.Editor",
+  "references": [
+    "Bonk.BonkStandardLibrary",
+    "Bonk.BonkStandardLibrary.Editor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": []
+}
