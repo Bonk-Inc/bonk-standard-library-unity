@@ -1,3 +1,5 @@
+using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 
 namespace Bonk.StandardLibrary.Settings
@@ -8,7 +10,10 @@ namespace Bonk.StandardLibrary.Settings
         private AudioSetting[] audioSettings;
         
         [SerializeField]
-        private Setting[] otherSettings; // IDK why we dont just have 1 array of settings, but do not want to mess with audioSettings atm
+        private Setting<bool>[] booleanSettings;
+
+        [SerializeField]
+        private Setting<int>[] numberSettings;
 
         private void Awake()
         {
@@ -24,8 +29,12 @@ namespace Bonk.StandardLibrary.Settings
                 setting.LoadSetting();
             }
 
-            foreach (var setting in otherSettings)
+            foreach (var setting in booleanSettings)
             {
+                setting.LoadSetting();
+            }
+
+            foreach (var setting in numberSettings) {
                 setting.LoadSetting();
             }
         }
