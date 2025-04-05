@@ -12,10 +12,19 @@ namespace Bonk.StandardLibrary.Settings
 
         private void Awake()
         {
+            StartCoroutine(Load());
+        }
+
+        private IEnumerator Load()
+        {
+            yield return new WaitForEndOfFrame();
+
             foreach (var setting in audioSettings)
             {
                 setting.LoadSetting();
             }
+
+            subtitleSetting?.LoadSetting();
         }
     }
 }
