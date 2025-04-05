@@ -10,10 +10,14 @@ namespace Bonk.StandardLibrary.Settings
         private AudioSetting[] audioSettings;
         
         [SerializeField]
+<<<<<<< HEAD
         private Setting<bool>[] booleanSettings;
 
         [SerializeField]
         private Setting<int>[] numberSettings;
+=======
+        private Setting[] otherSettings; // IDK why we dont just have 1 array of settings, but do not want to mess with audioSettings atm
+>>>>>>> 02c1e394cc251e26d608a6938bbdb2b0f468ee34
 
         private void Awake()
         {
@@ -29,6 +33,7 @@ namespace Bonk.StandardLibrary.Settings
                 setting.LoadSetting();
             }
 
+<<<<<<< HEAD
             foreach (var setting in booleanSettings)
             {
                 setting.LoadSetting();
@@ -37,6 +42,12 @@ namespace Bonk.StandardLibrary.Settings
             foreach (var setting in numberSettings) {
                 setting.LoadSetting();
             }
+=======
+            foreach (var setting in otherSettings)
+            {
+                setting.LoadSetting();
+            }
+>>>>>>> 02c1e394cc251e26d608a6938bbdb2b0f468ee34
         }
     }
 }

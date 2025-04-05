@@ -4,7 +4,7 @@ using TMPro;
 
 namespace Bonk.StandardLibrary.Settings
 {
-    public class SubtitleSetting : Setting<bool>
+    public class BooleanSetting : Setting<bool>
     {
         public const int PLAYERPREF_BOOL_TRUE = 1;
         public const int PLAYERPREF_BOOL_FALSE = 0;
