@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-namespace Bonk.BonkStandardLibrary.GameFlow.LoadingScreen
+namespace Bonk.StandardLibrary.GameFlow.LoadingScreen
 {
     public abstract class LoadingScreen : MonoBehaviour
     {

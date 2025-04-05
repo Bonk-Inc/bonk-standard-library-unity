@@ -3,7 +3,7 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace Bonk.BonkStandardLibrary.GameFlow.LoadingScreen
+namespace Bonk.StandardLibrary.GameFlow.LoadingScreen
 {
     public class FadeLoadingScreen : LoadingScreen
     {
@@ -29,7 +29,7 @@ namespace Bonk.BonkStandardLibrary.GameFlow.LoadingScreen
             if (showKarel)
             {
                 animator?.SetBool("Open", true);
-                this.onOpen = onOpened;
+                onOpen = onOpened;
                 return;
             }
 
@@ -39,7 +39,7 @@ namespace Bonk.BonkStandardLibrary.GameFlow.LoadingScreen
 
         public void KarelOpen()
         {
-            this.onOpen?.Invoke();
+            onOpen?.Invoke();
         }
 
         public override void CloseLoadingScreen(Action onClosed = null)
@@ -60,7 +60,7 @@ namespace Bonk.BonkStandardLibrary.GameFlow.LoadingScreen
 
         public void KarelCLose()
         {
-            this.onClose?.Invoke();
+            onClose?.Invoke();
         }
 
         private IEnumerator LerpScreen(float from, float to, Action done = null)

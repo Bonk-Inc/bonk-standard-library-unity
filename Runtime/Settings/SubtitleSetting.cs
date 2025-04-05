@@ -2,7 +2,7 @@ using System;
 using UnityEngine;
 using TMPro;
 
-namespace Bonk.BonkStandardLibrary.Settings
+namespace Bonk.StandardLibrary.Settings
 {
     public class SubtitleSetting : Setting<int>
     {

@@ -3,7 +3,7 @@ using UnityEngine.Audio;
 using UnityEngine.UI;
 using UnityEngine.Events;
 
-namespace Bonk.BonkStandardLibrary.Settings
+namespace Bonk.StandardLibrary.Settings
 {
     public class AudioSetting : Setting<float> 
     {

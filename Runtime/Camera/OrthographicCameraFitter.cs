@@ -1,7 +1,8 @@
+using Bonk.StandardLibrary.Numerics;
 using UnityEngine;
 using Unity.Cinemachine;
 
-namespace Bonk.BonkStandardLibrary.Camera
+namespace Bonk.StandardLibrary.Camera
 {
     public class OrthographicCameraFitter
     {

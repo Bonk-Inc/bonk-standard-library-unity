@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-namespace Bonk.BonkStandardLibrary.GameFlow.SceneLoading
+namespace Bonk.StandardLibrary.GameFlow.SceneLoading
 {
     public class SceneLoader : MonoBehaviour
     {

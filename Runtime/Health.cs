@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.Events;
 
-namespace Bonk.BonkStandardLibrary
+namespace Bonk.StandardLibrary
 {
     public class Health : MonoBehaviour
     {

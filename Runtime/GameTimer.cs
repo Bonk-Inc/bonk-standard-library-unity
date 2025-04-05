@@ -2,7 +2,7 @@ using System;
 using System.Collections;
 using UnityEngine;
 
-namespace Bonk.BonkStandardLibrary
+namespace Bonk.StandardLibrary
 {
     public class GameTimer : MonoBehaviour
     {

@@ -1,14 +1,17 @@
 using System.Collections;
+using Bonk.StandardLibrary.Numerics;
 using UnityEngine;
 using Unity.Cinemachine;
 
-namespace Bonk.BonkStandardLibrary.Camera
+namespace Bonk.StandardLibrary.Camera
 {
     public class CameraFocus : MonoBehaviour
     {
-        [SerializeField] private float margin, lerpSpeed = 10;
+        [SerializeField] 
+        private float margin, lerpSpeed = 10;
 
-        [SerializeField] private OrthographicCameraFitter.Sticky stickySide;
+        [SerializeField] 
+        private OrthographicCameraFitter.Sticky stickySide;
 
         private CinemachineCamera cam;
 

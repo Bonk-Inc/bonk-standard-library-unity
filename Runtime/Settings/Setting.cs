@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Bonk.BonkStandardLibrary.Settings
+namespace Bonk.StandardLibrary.Settings
 {
     public abstract class Setting<T> : MonoBehaviour
     {

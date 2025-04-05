@@ -1,7 +1,8 @@
+using Bonk.StandardLibrary.Physics;
 using UnityEngine;
 using UnityEngine.Events;
 
-namespace Bonk.BonkStandardLibrary.Camera
+namespace Bonk.StandardLibrary.Camera
 {
     public class LevelBoundsCalculator : MonoBehaviour
     {

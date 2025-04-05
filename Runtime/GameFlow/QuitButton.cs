@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Bonk.BonkStandardLibrary.GameFlow
+namespace Bonk.StandardLibrary.GameFlow
 {
     public class QuitButton : MonoBehaviour
     {

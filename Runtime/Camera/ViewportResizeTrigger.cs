@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Bonk.BonkStandardLibrary.Camera
+namespace Bonk.StandardLibrary.Camera
 {
     public class ViewportResizeTrigger : MonoBehaviour
     {

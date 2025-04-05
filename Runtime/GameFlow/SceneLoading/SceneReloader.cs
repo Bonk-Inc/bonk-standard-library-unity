@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Bonk.BonkStandardLibrary.GameFlow.SceneLoading
+namespace Bonk.StandardLibrary.GameFlow.SceneLoading
 {
     public class SceneReloader : MonoBehaviour
     {
