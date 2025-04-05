@@ -8,7 +8,7 @@ namespace Bonk.StandardLibrary.Settings
         private AudioSetting[] audioSettings;
         
         [SerializeField]
-        private SubtitleSetting subtitleSetting;
+        private Setting[] otherSettings; // IDK why we dont just have 1 array of settings, but do not want to mess with audioSettings atm
 
         private void Awake()
         {
@@ -24,7 +24,10 @@ namespace Bonk.StandardLibrary.Settings
                 setting.LoadSetting();
             }
 
-            subtitleSetting?.LoadSetting();
+            foreach (var setting in otherSettings)
+            {
+                setting.LoadSetting();
+            }
         }
     }
 }

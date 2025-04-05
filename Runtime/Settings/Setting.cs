@@ -7,6 +7,9 @@ namespace Bonk.StandardLibrary.Settings
         [SerializeField] 
         protected string settingName;
         
+        [SerializeField]
+        protected T defaultValue;
+
         protected string PlayerPrefKey;
 
         public abstract void SetupSetting();
