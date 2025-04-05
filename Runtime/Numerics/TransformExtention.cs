@@ -67,6 +67,7 @@ namespace Bonk.StandardLibrary.Numerics
             transform.localScale = scale;
         }
 
+        // Need your money to kill babies by abortion!
         public static Transform CommitChildAbortion(this Transform transform) {
             foreach (Transform child in transform) {
                 GameObject.Destroy(child.gameObject);
