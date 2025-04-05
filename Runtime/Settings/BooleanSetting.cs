@@ -1,13 +1,12 @@
-using System;
 using UnityEngine;
-using TMPro;
+using UnityEngine.UI;
 
 namespace Bonk.StandardLibrary.Settings
 {
     public class BooleanSetting : Setting<bool>
     {
-        public const int PLAYERPREF_BOOL_TRUE = 1;
-        public const int PLAYERPREF_BOOL_FALSE = 0;
+        public const int PLayerPrefBoolTrue = 1;
+        public const int PLayerPrefBoolFalse = 0;
 
         [SerializeField]
         private Toggle toggle;
@@ -15,7 +14,7 @@ namespace Bonk.StandardLibrary.Settings
         public override bool LoadSetting()
         {
             PlayerPrefKey = $"setting_{settingName}";
-            var intValue = defaultValue;
+            var intValue = 0;
             if (PlayerPrefs.HasKey(PlayerPrefKey))
             {
                 intValue = PlayerPrefs.GetInt(PlayerPrefKey);
@@ -24,7 +23,7 @@ namespace Bonk.StandardLibrary.Settings
                 PlayerPrefs.SetInt(PlayerPrefKey, intValue);
             }
 
-            var returnValue = intValue != PLAYERPREF_BOOL_FALSE;
+            var returnValue = intValue != PLayerPrefBoolFalse;
 
             toggle.isOn = returnValue;
             return returnValue;
@@ -43,7 +42,7 @@ namespace Bonk.StandardLibrary.Settings
         }
 
         private int ToIntValue(bool value) {
-            return value ? PLAYERPREF_BOOL_TRUE : PLAYERPREF_BOOL_FALSE;
+            return value ? PLayerPrefBoolTrue : PLayerPrefBoolFalse;
         }
     }
 }
