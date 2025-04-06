@@ -5,9 +5,11 @@ namespace Bonk.StandardLibrary
 {
     public class Health : MonoBehaviour
     {
-        public int CurrentHealth { get; private set; }
+        [field:SerializeField]
+        public int CurrentHealth { get; protected set; }
 
-        public int MaxHealth { get; private set; } = int.MaxValue;
+        [field:SerializeField]
+        public int MaxHealth { get; protected set; } = int.MaxValue;
 
         [SerializeField] private bool invincible;
 
@@ -24,6 +26,8 @@ namespace Bonk.StandardLibrary
             }
         }
 
+        public UnityEvent<OnHealthChangedEventArgs> OnMaxHealthChanged;
+       
         public UnityEvent<OnHealthChangedEventArgs> OnHealthChanged;
         public UnityEvent<OnHealthChangedEventArgs> OnDealth;
 
@@ -60,6 +64,13 @@ namespace Bonk.StandardLibrary
 
             if (CurrentHealth == 0)
                 CallHealthChangeEvent(oldHealth, OnDealth);
+        }
+        
+        public void SetMaxHealth(int newHealth)
+        {
+            var oldHealth = MaxHealth;
+            MaxHealth = newHealth;
+            CallHealthChangeEvent(oldHealth, OnMaxHealthChanged);
         }
 
         private void CallHealthChangeEvent(int oldHealth, UnityEvent<OnHealthChangedEventArgs> healthEvent)
