@@ -6,11 +6,15 @@ namespace Bonk.StandardLibrary
 {
     public class GameTimer : MonoBehaviour
     {
+        [SerializeField]
+        private bool keepAlive = true;
+    
         public static GameTimer Instance { get; private set; }
     
         public int SecondsElapsed { get; private set; }
 
         public event Action<TimerEventType, int> OnTimerStateChange;
+        public event Action<int> OnTimerIncremented;
 
         private Coroutine _timerCoroutine;
     
@@ -21,7 +25,10 @@ namespace Bonk.StandardLibrary
             else
                 Instance = this;
 
-            DontDestroyOnLoad(gameObject);
+            if (keepAlive)
+            {
+                DontDestroyOnLoad(gameObject);
+            }
         }
 
         public void StartTimer()
@@ -57,6 +64,7 @@ namespace Bonk.StandardLibrary
             while (true)
             {
                 Instance.SecondsElapsed++;
+                OnTimerIncremented?.Invoke(Instance.SecondsElapsed);
                 yield return new WaitForSeconds(1f);
             }
         }
